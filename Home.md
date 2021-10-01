@@ -1,0 +1,1 @@
+Welcome to the foxtrot4392 wiki! As the project is update, more information will be written here.
