@@ -1,0 +1,36 @@
+# Pre-Alpha
+- 0.1.0: Implement main menu
+  - 0.1.1: Implement splash screen
+  - 0.1.2: Implement credits menu
+  - 0.1.6: Implement settings menu
+  - 0.1.9: Implement load menu
+- 0.2.0: Implement levels (spawn, 1st enemy level, store)
+  - 0.2.5: Implement pause menu
+- 0.3.0: Implement player
+- 0.4.0: Implement inventory system
+- 0.5.0: Implement weapons, items, armor, accessories
+  - 0.5.1: Implement melee weapons
+  - 0.5.2: Implement ranged weapons
+  - 0.5.3: Implement items
+  - 0.5.4: Implement armor
+  - 0.5.5: Implement accessories
+  - 0.5.9: Implement a store
+- 0.6.0: Implement save system
+- 0.7.0: Implement dialogue system
+- 0.8.0: Add development functionality
+  - Add a development console
+- 0.9.0: Implement remaining MVP gameplay
+  - 0.9.3: Create loot table, economy, and rewards from mobbing/searching
+  - 0.9.8: Implement enemy
+  - 0.9.9: Enhanced player and enemy movement
+# Alpha **(MVP)**
+- 1.0.0: Working build
+  - 1.0.2: Texture spawn
+  - 1.0.4: Texture store
+  - 1.0.6: Texture seafloor level
+  - 1.0.9: Add more enemies to seafloor level
+# Beta
+
+# Release
+
+# Post-Release
