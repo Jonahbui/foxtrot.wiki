@@ -1,5 +1,5 @@
-# Pre-Alpha
- ### 0.1.0: ~~Implement main menu~~
+# Alpha **(MVP)**
+### 0.1.0: ~~Implement main menu~~
   - 0.1.1: ~~Implement splash screen~~
   - 0.1.2: ~~Implement credits menu~~
   - 0.1.6: ~~Implement settings menu~~
@@ -50,14 +50,12 @@
   - 0.9.7: Create loot table, economy, and rewards from mobbing/searching
   - 0.9.9: Enhanced player and enemy movement
 
-# Alpha **(MVP)**
-### 1.0.0: Working build
+# Beta - Feature Addition and Revision
+### 1.0.0: Beautification
   - 1.0.2: Texture spawn
   - 1.0.4: Texture store
   - 1.0.6: Texture seafloor level
   - 1.0.9: Add more enemies to seafloor level
-# Beta
-
 # Release
 
 # Post-Release
