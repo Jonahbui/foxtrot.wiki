@@ -47,7 +47,7 @@
 
 ### 0.9.0: Implement remaining MVP gameplay
   - 0.9.5: ~~Implement enemy~~
-  - 0.9.7: Create loot table, economy, and rewards from mobbing/searching
+  - 0.9.7: ~~Create loot table, economy, and rewards from mobbing/searching~~
   - 0.9.9: Enhanced player and enemy movement
 
 # Beta - Feature Addition and Revision
