@@ -59,8 +59,8 @@
 ### 1.1.0: Atlantis | 11/18/2021 - 11/26/2021
   - 1.1.2: Create Atlantis level
   - 1.1.4: Create Atlantis enemies (1 of each regular enemy and 1 boss)
-  - 1.1.6: Add new items and implement armor
-  - 1.1.8: Add pathing feature so the player can choose which level they can explore
+  - 1.1.6: Add new items and ~~implement armor~~
+  - 1.1.8: ~~Add pathing feature so the player can choose which level they can explore~~
 # Release
 
 # Post-Release
