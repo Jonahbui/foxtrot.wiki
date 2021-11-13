@@ -52,10 +52,15 @@
 
 # Beta - Feature Addition and Revision
 ### 1.0.0: Beautification
-  - 1.0.2: Texture spawn
-  - 1.0.4: Texture store
+  - 1.0.2: Texture spawn and store
+  - 1.0.4: Implement walking enemy, boss enemy, and projectile shooting enemy
   - 1.0.6: Texture seafloor level
-  - 1.0.9: Add more enemies to seafloor level
+  - 1.0.9: Add more enemies and a boos to seafloor level
+### 1.1.0: Atlantis
+  - 1.1.2: Create Atlantis level
+  - 1.1.4: Create Atlantis enemies
+  - 1.1.6: Add new items and implement armor
+  - 1.1.8: Add pathing feature so the player can choose which level they can explore
 # Release
 
 # Post-Release
