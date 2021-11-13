@@ -37,7 +37,7 @@
   - 0.6.6: ~~Implement player saves~~
   - 0.6.9: ~~Implement player loading~~
 
-### 0.7.0: ~~Implement dialogue system
+### 0.7.0: ~~Implement dialogue system~~
   - 0.7.6: ~~Implement dialogue branching~~
   - 0.7.8: ~~Implement option choosing in dialogue~~
   - 0.7.9: ~~Implement dialogue infobox (show who is speaking with picture)~~
